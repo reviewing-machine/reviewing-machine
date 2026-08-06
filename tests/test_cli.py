@@ -1,10 +1,10 @@
 import pytest
 from unittest.mock import patch, MagicMock
 from click.testing import CliRunner
-from name_of_the_machine.cli import run
+from reviewing_machine.cli import run
 
-@patch('name_of_the_machine.cli.fileinput')
-@patch('name_of_the_machine.machine.machine')
+@patch('reviewing_machine.cli.fileinput')
+@patch('reviewing_machine.machine.machine')
 def test_cli_run_success(mock_machine, mock_fileinput):
     # Mocking standard input pipeline
     mock_fileinput.input.return_value = ["user: hello\n"]
